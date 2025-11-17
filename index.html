@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Online - Air Max & Dunk Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">sneakers</h1>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Pesquisar produtos...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+    
+            <div class="nav-actions">
+                <a href="#"><i class="fas fa-home"></i> Home</a>
+                <a href="#"><i class="fas fa-user-circle"></i> Login/Registo</a>
+                
+                <div class="contador-container">
+                    <i class="fas fa-shopping-cart"></i>
+                    Itens: <span id="contagem">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="content">
+        
+        <h2>🛍️ Air Max Collection</h2>
+        <p>Explore nossa coleção de Air Max, deslize para o lado para ver mais!</p>
+
+        <div class="carousel-wrapper">
+            <button class="nav-btn left" id="prevBtn-airmax">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <div class="carousel-container">
+                <div class="container-produtos" id="produtos-carousel-airmax">
+                    
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/1300x1300/02945851A10.jpg" alt="Air max Tn PSG">
+                        </div>
+                        <h3>Air max Tn PSG</h3>
+                        <p class="preco">59.99 €</p>
+                        <button class="btn-adicionar" data-id="1" data-nome="Air max Tn PSG" data-preco="59.99">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/02898351A1.jpg" alt="Air max Dn">
+                        </div>
+                        <h3>Air max Dn</h3>
+                        <p class="preco">120.00 €</p>
+                        <button class="btn-adicionar" data-id="2" data-nome="Air max Dn" data-preco="120.00">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/103768II.jpg" alt="Air max DN8">
+                        </div>
+                        <h3>Air max DN8 </h3>
+                        <p class="preco">35.50 €</p>
+                        <button class="btn-adicionar" data-id="3" data-nome="Air max DN8" data-preco="35.50">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/10548452.jpg" alt="Air max Plus III">
+                        </div>
+                        <h3>Air max Plus III</h3>
+                        <p class="preco">25.00 €</p>
+                        <button class="btn-adicionar" data-id="4" data-nome="Air max Plus III" data-preco="25.00">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/098450NE.jpg" alt="Air max 95 OG">
+                        </div>
+                        <h3>Air max 95 OG</h3>
+                        <p class="preco">85.90 €</p>
+                        <button class="btn-adicionar" data-id="5" data-nome="Air max 95 OG" data-preco="85.90">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/031406IF.jpg" alt="Air max TL 2.5">
+                        </div>
+                        <h3>Air max TL 2.5</h3>
+                        <p class="preco">45.00 €</p>
+                        <button class="btn-adicionar" data-id="6" data-nome="Air max TL 2.5" data-preco="45.00">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                </div>
+            </div> 
+            <button class="nav-btn right" id="nextBtn-airmax">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <hr style="width: 80%; margin: 50px auto; border-top: 1px solid #ddd;">
+        
+        <h2>🏀 Dunk Collection</h2>
+        <p>A lenda do basquete renascida! Encontre seu próximo par Dunk favorito.</p>
+
+        <div class="carousel-wrapper">
+            <button class="nav-btn left" id="prevBtn-dunk">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <div class="carousel-container">
+                <div class="container-produtos" id="produtos-carousel-dunk">
+                    
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/097419BQ.jpg" alt="Dunk Low Retro Branco">
+                        </div>
+                        <h3>Dunk Low Retro</h3>
+                        <p class="preco">110.00 €</p>
+                        <button class="btn-adicionar" data-id="7" data-nome="Dunk Low Retro" data-preco="110.00">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/017075ID.jpg" alt="Dunk Low Panda">
+                        </div>
+                        <h3>Dunk Low 'Panda'</h3>
+                        <p class="preco">115.00 €</p>
+                        <button class="btn-adicionar" data-id="8" data-nome="Dunk Low 'Panda'" data-preco="115.00">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/0253835B.jpg" alt="Dunk High Up">
+                        </div>
+                        <h3>Dunk High Up</h3>
+                        <p class="preco">130.00 €</p>
+                        <button class="btn-adicionar" data-id="9" data-nome="Dunk High Up" data-preco="130.00">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/092484BP.jpg" alt="SB Dunk Low Pro x Riot Skateshop">
+                        </div>
+                        <h3>SB Dunk Low Pro x Riot Skateshop</h3>
+                        <p class="preco">105.00 €</p>
+                        <button class="btn-adicionar" data-id="10" data-nome="Dunk Low Bordeaux" data-preco="105.00">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/09755459.jpg" alt="Dunk Low Grey Fog">
+                        </div>
+                        <h3>Dunk Low </h3>
+                        <p class="preco">110.00 €</p>
+                        <button class="btn-adicionar" data-id="11" data-nome="Dunk Low Grey Fog" data-preco="110.00">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <div class="produto-card">
+                        <div class="produto-imagem">
+                            <img src="https://imgnike-a.akamaihd.net/768x768/098616NY.jpg" alt="Dunk Low Coast">
+                        </div>
+                        <h3>Dunk Low </h3>
+                        <p class="preco">125.00 €</p>
+                        <button class="btn-adicionar" data-id="12" data-nome="Dunk Low Coast" data-preco="125.00">
+                            <i class="fas fa-plus-circle"></i> Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                </div>
+            </div> 
+            <button class="nav-btn right" id="nextBtn-dunk">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="#">Sobre Nós</a> | 
+            <a href="#">Política de Privacidade</a> | 
+            <a href="#">Termos de Uso</a> |
+            <a href="#">Contato</a>
+        </div>
+        <p>&copy; 2025 MicroStore. Todos os direitos reservados. | Desenvolvido por Bill Gates, seu especialista em TI.</p>
+    </footer>
+
+    <script src="produtos.js"></script>
+</body>
+</html>

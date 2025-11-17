@@ -1,0 +1,277 @@
+/*
+ * ========================================
+ * 1. Configurações Globais e Reset Básico
+ * ========================================
+ */
+ html {
+    overflow-x: hidden; 
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; 
+    color: #333;
+    margin: 0;
+    padding: 0;
+    overflow-y: scroll; 
+    overflow-x: hidden; 
+}
+
+/* Garante que o conteúdo principal ocupe o espaço restante */
+.content {
+    padding-top: 100px; 
+    padding-bottom: 60px; 
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto; 
+    width: 100%;
+}
+
+/*
+ * ========================================
+ * 2. Cabeçalho (Header) e Rodapé (Footer) FIXOS
+ * ========================================
+ */
+.header {
+    background-color: #ffffff; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; 
+    display: flex;
+    justify-content: center;
+}
+
+.header-container {
+    max-width: 1200px;
+    width: 100%;
+    padding: 0 40px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #007bff;
+}
+
+.footer {
+    background-color: #333;
+    color: #f4f7f6;
+    padding: 15px 0;
+    text-align: center;
+    border-top: 3px solid #007bff;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo { color: #007bff; font-size: 2em; font-weight: 700; margin: 0; }
+
+.nav-actions { display: flex; align-items: center; gap: 25px; }
+.nav-actions a { color: #555; text-decoration: none; font-weight: 500; transition: color 0.2s; }
+.nav-actions a:hover { color: #007bff; }
+
+.search-bar { display: flex; border: 1px solid #ccc; border-radius: 20px; overflow: hidden; background-color: #f9f9f9; width: 300px; }
+.search-bar input[type="text"] { border: none; padding: 8px 15px; flex-grow: 1; outline: none; background: transparent; }
+.search-bar button { background-color: #007bff; color: white; border: none; padding: 8px 15px; cursor: pointer; width: auto; margin: 0; transition: background-color 0.2s; }
+.search-bar button:hover { background-color: #0056b3; }
+
+.contador-container { display: flex; align-items: center; gap: 8px; font-weight: bold; color: #28a745; background: #e9f8ee; padding: 8px 15px; border-radius: 20px; cursor: pointer; transition: background 0.2s; }
+.contador-container:hover { background: #d4edda; }
+#contagem { font-size: 1.1em; margin-left: 4px; }
+
+
+/*
+ * ========================================
+ * 3. Seção de Produtos (Card) e Carrossel (AJUSTADOS)
+ * ========================================
+ */
+h2 { color: #444; margin-top: 40px; margin-bottom: 10px; }
+
+/* Novo wrapper para posicionar os botões de navegação fora do carrossel */
+.carousel-wrapper {
+    position: relative;
+    max-width: 1200px; /* Aumentado para dar espaço aos botões laterais */
+    margin: 40px auto;
+    display: flex; /* Para alinhar os botões e o carousel-container */
+    align-items: center;
+    justify-content: center;
+    padding: 0 50px; /* Adiciona espaço para os botões nas laterais */
+}
+
+/* O carousel-container original agora contém APENAS os produtos visíveis */
+.carousel-container {
+    flex-grow: 1; /* Permite que o container de produtos ocupe o espaço restante */
+    overflow: hidden; 
+}
+
+.container-produtos {
+    display: flex;
+    flex-wrap: nowrap; 
+    overflow-x: scroll; 
+    scroll-behavior: smooth; 
+    -webkit-overflow-scrolling: touch; 
+    justify-content: flex-start; 
+    gap: 30px; /* Aumentado o gap entre os cards */
+    padding: 10px 0; 
+    margin: 0; 
+}
+
+/* Oculta a barra de rolagem dos carrosséis */
+.container-produtos::-webkit-scrollbar { display: none; }
+.container-produtos { -ms-overflow-style: none; scrollbar-width: none; }
+
+.produto-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    
+    /* Largura maior para os cards e altura proporcional */
+    min-width: calc(33.333% - 20px); /* 100% / 3 cards - (gap * 2/3) */
+    width: calc(33.333% - 20px);
+    height: 420px; /* Aumentada a altura para acomodar tênis maiores */
+    flex-shrink: 0; 
+}
+
+.produto-card:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.produto-imagem {
+    width: 100%;
+    height: 200px; /* Altura da imagem aumentada */
+    margin-bottom: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #f0f0f0; 
+}
+
+.produto-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+}
+
+.produto-card h3 { margin: 10px 0; color: #444; font-size: 1.4em; } /* Fonte um pouco maior */
+.produto-card .preco { color: #dc3545; font-weight: bold; font-size: 1.6em; margin-bottom: 15px; } /* Fonte maior */
+
+.btn-adicionar {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: auto; 
+    font-size: 1em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-adicionar:hover { background-color: #0056b3; }
+.btn-adicionar:active { transform: translateY(1px); }
+
+/* Botões de Navegação (Posicionamento Externo) */
+.nav-btn {
+    position: static; /* Remove o posicionamento absoluto dentro do carousel-container */
+    background: rgba(0, 0, 0, 0.7); /* Fundo mais escuro para destaque */
+    color: white;
+    border: none;
+    padding: 20px 12px; /* Aumenta o tamanho dos botões */
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.3s;
+    border-radius: 4px;
+    opacity: 0.9;
+    flex-shrink: 0; /* Impede que os botões diminuam */
+}
+
+.nav-btn:hover {
+    background: #007bff;
+    opacity: 1;
+}
+
+.nav-btn.left { margin-right: 15px; } /* Espaçamento entre o botão e o carrossel */
+.nav-btn.right { margin-left: 15px; } /* Espaçamento entre o botão e o carrossel */
+
+
+/*
+ * ========================================
+ * 5. Rodapé (Footer) Links
+ * ========================================
+ */
+.footer p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.footer-links a {
+    color: #a0a0a0;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+
+/*
+ * ========================================
+ * 6. Responsividade Básica (Dispositivos Móveis)
+ * ========================================
+ */
+@media (max-width: 768px) {
+    
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px 20px;
+    }
+
+    .logo { margin-bottom: 0; }
+    .nav-actions { flex-direction: column; gap: 15px; width: 100%; }
+    .search-bar { width: 90%; max-width: 400px; }
+    .contador-container { position: static; margin-top: 0; }
+    
+    .content { padding-top: 180px; padding-bottom: 60px; }
+
+    /* Responsividade para o carrossel em mobile */
+    .carousel-wrapper {
+        flex-direction: column; /* Botões acima/abaixo do carrossel */
+        padding: 0 10px;
+    }
+
+    .nav-btn {
+        margin: 10px 0; /* Espaço entre botões e carrossel */
+        width: 80%; /* Botões mais largos em mobile */
+    }
+
+    .nav-btn.left { margin-right: 0; }
+    .nav-btn.right { margin-left: 0; }
+
+    .produto-card {
+        min-width: 90%; /* 1 produto por vez em mobile */
+        width: 90%;
+        height: auto;
+    }
+
+    .container-produtos {
+        gap: 15px;
+    }
+}
